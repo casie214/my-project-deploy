@@ -1017,12 +1017,12 @@ html {
   border-radius: 10px;
 }
 
-.video__container video {
+.video__container video,
+.video__container iframe {
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: cover;
-  object-position: center;
+  border: 0;
 }
 
 .tour__contact {
